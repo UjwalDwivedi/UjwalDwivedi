@@ -166,16 +166,3 @@ I'm always glad to connect with people who enjoy learning, building, and exchang
   <a href="https://ujwal-portfolio-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-14B8A6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-<details>
-  <summary><strong>Generated visual concepts used while designing this README</strong></summary>
-  <p>These are illustrative design explorations, not screenshots of live project interfaces. The project cards above use cropped artwork from these concepts, alongside the dedicated A-Mazing illustration.</p>
-  <img src="assets/generated-concepts/readme-concept-1.png" alt="Generated README concept artwork one" width="100%" />
-  <br />
-  <img src="assets/generated-concepts/readme-concept-2.png" alt="Generated README concept artwork two" width="100%" />
-  <br />
-  <img src="assets/generated-concepts/a-mazing-artwork.png" alt="Generated A-Mazing artwork" width="100%" />
-</details>
-
-<div align="center">
-  <sub>Curiosity into working systems. · Built with consistency and a willingness to learn.</sub>
-</div>
