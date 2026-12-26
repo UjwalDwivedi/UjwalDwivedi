@@ -5,7 +5,7 @@
 -->
 
 <div align="center">
-  <img src="assets/ujwal-banner.png" alt="Ujwal Dwivedi — Bio Science and Bio Engineering, IIT Jodhpur" width="100%" />
+  <img src="assets/Ujwal_banner.png" alt="Ujwal Dwivedi — Bio Science and Bio Engineering, IIT Jodhpur" width="100%" />
 
   <p>
     <a href="https://github.com/UjwalDwivedi"><img src="https://img.shields.io/badge/GitHub-UjwalDwivedi-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
