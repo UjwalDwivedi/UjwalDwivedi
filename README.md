@@ -1,168 +1,181 @@
+<!--
+  GitHub Profile README for Ujwal Dwivedi
+  To use: create a public repository named exactly "UjwalDwivedi"
+  and upload this README.md together with the assets/ folder.
+-->
+
 <div align="center">
+  <img src="assets/ujwal-banner.png" alt="Ujwal Dwivedi — Bio Science and Bio Engineering, IIT Jodhpur" width="100%" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1724&height=190&section=header&text=UJWAL%20DWIVEDI&fontSize=48&fontColor=EAF4F4&animation=fadeIn&fontAlignY=40&desc=Curiosity%20into%20working%20systems.&descSize=17&descColor=28C6B8&descAlignY=65"/>
-
-### Bio Science & Bio Engineering @ IIT Jodhpur
-
-**Exploring AI · Building Systems · Engineering Ideas**
-
-[Portfolio](https://ujwal-portfolio-alpha.vercel.app/) · [GitHub](https://github.com/UjwalDwivedi)
-
+  <p>
+    <a href="https://github.com/UjwalDwivedi"><img src="https://img.shields.io/badge/GitHub-UjwalDwivedi-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/ujwal-dwivedi-216ba139a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+    <a href="https://ujwal-portfolio-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-14B8A6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="mailto:ujwaldwivedi172@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
 </div>
 
 ---
 
 ## About Me
 
-I'm Ujwal, an undergraduate pursuing **Bio Science and Bio Engineering at the Indian Institute of Technology, Jodhpur**.
+Hi, I'm **Ujwal Dwivedi**, an undergraduate student pursuing **Bio Science and Bio Engineering at the Indian Institute of Technology Jodhpur**.
 
-I enjoy exploring technology beyond my academic curriculum, particularly understanding how intelligent systems work and building applications that solve practical problems.
+I enjoy exploring how technology can turn complex ideas into useful systems. My interests span **AI/ML, agentic systems, software development, systems engineering, and computational applications in biology**. I like learning by building: understanding a problem, designing a solution, and then testing it in practice.
 
-My interests include:
+## Areas I Explore
 
-- **Agentic AI:** Multi-agent systems, autonomous workflows and intelligent orchestration.
-- **Machine Learning:** Classical ML, deep learning and neural network architectures.
-- **LLM Engineering:** RAG, vector databases and intelligent AI applications.
-- **Systems Programming:** Data structures, algorithms, concurrency and low-level programming.
-- **Software Engineering:** Backend development, APIs and end-to-end applications.
+- **Agentic AI & LLM applications** — tool-using agents, retrieval-augmented generation, orchestration, and conversational systems.
+- **Machine Learning & Deep Learning** — model development, experimentation, and applied problem-solving.
+- **Systems & Infrastructure** — observability, distributed components, automation, and performance-aware design.
+- **Computational Biology** — exploring the intersection of biological questions and computational methods.
 
-I believe the best way to understand a technology is to build something with it.
+## Tech Stack
+
+*Click any badge to open its official documentation or project page.*
+
+**Languages**  
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+<a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" /></a>
+<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+
+**AI / Machine Learning**  
+<a href="https://pytorch.org/docs/stable/index.html"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" /></a>
+<a href="https://scikit-learn.org/stable/"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" /></a>
+<a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" /></a>
+<a href="https://langchain-ai.github.io/langgraph/"><img src="https://img.shields.io/badge/LangGraph-2D6A4F?style=for-the-badge&logo=graphql&logoColor=white" alt="LangGraph" /></a>
+<a href="https://platform.openai.com/docs/overview"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" /></a>
+
+**Backend, Data & Retrieval**  
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
+<a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" /></a>
+<a href="https://qdrant.tech/documentation/"><img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" /></a>
+<a href="https://www.pinecone.io/learn/"><img src="https://img.shields.io/badge/Pinecone-008A7A?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone" /></a>
+<a href="https://networkx.org/documentation/stable/"><img src="https://img.shields.io/badge/NetworkX-2C6E49?style=for-the-badge" alt="NetworkX" /></a>
+<a href="https://prometheus.io/docs/introduction/overview/"><img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" /></a>
+
+**Infrastructure & Tools**  
+<a href="https://kubernetes.io/docs/home/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" /></a>
+<a href="https://docs.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
+<a href="https://www.raylib.com/"><img src="https://img.shields.io/badge/Raylib-000000?style=for-the-badge" alt="Raylib" /></a>
+<a href="https://man7.org/linux/man-pages/man7/pthreads.7.html"><img src="https://img.shields.io/badge/POSIX_Threads-444444?style=for-the-badge" alt="POSIX Threads" /></a>
+<a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://react.dev/learn"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
+<a href="https://vite.dev/guide/"><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
+<a href="https://tailwindcss.com/docs"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
 
 ---
 
-# Selected Projects
+## Featured Projects
 
-### 01. Inframind
-**Autonomous Incident Response & Remediation Pipeline**
+### 01 · InfraMind — Autonomous Incident Response & Remediation
+
+<p align="center">
+  <a href="https://github.com/devlup-labs/InfraMind"><img src="assets/projects/inframind.png" alt="Generated InfraMind architecture artwork" width="82%" /></a>
+</p>
+
+An AI-driven, self-healing Kubernetes observability pipeline for a live ML inference workload. It monitors system signals, investigates anomalies, reasons over operational evidence, and coordinates guarded remediation with a human-readable incident report.
+
+- Parallel investigation across metrics, logs, and Kubernetes state.
+- Prometheus and `kubectl` observations, with semantic log retrieval through Qdrant.
+- A typed NetworkX evidence graph to connect infrastructure signals and incident context.
+- Agent-based diagnosis, verification, remediation checks, and rollback escalation.
+
+<a href="https://github.com/devlup-labs/InfraMind"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="InfraMind repository" /></a>
+<a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" /></a>
+<a href="https://langchain-ai.github.io/langgraph/"><img src="https://img.shields.io/badge/LangGraph-2D6A4F?style=flat-square" alt="LangGraph" /></a>
+<a href="https://qdrant.tech/"><img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant" /></a>
+<a href="https://prometheus.io/"><img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" /></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
+<a href="https://networkx.org/"><img src="https://img.shields.io/badge/NetworkX-2C6E49?style=flat-square" alt="NetworkX" /></a>
+
+### 02 · A-Mazing — Real-Time Maze & Pathfinding Visualizer
+
+<p align="center">
+  <a href="https://github.com/bearcut/A-mazing"><img src="assets/projects/a-mazing.png" alt="Generated A-Mazing pathfinding visualizer artwork" width="82%" /></a>
+</p>
+
+A real-time maze generation and pathfinding visualizer built in C with Raylib. It lets users generate mazes, watch search algorithms explore them, and compare solver performance.
+
+- Maze generation: Depth-First Search, Binary Tree, and Sidewinder.
+- Pathfinding: A*, Breadth-First Search, Depth-First Search, and Dijkstra.
+- POSIX-threaded solver execution to keep the rendering loop responsive.
+- Custom min-heaps, queues, stacks, mutex-protected grid access, and live benchmarking.
+
+<a href="https://github.com/bearcut/A-mazing"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="A-Mazing repository" /></a>
+<a href="https://www.raylib.com/"><img src="https://img.shields.io/badge/Raylib-000000?style=flat-square" alt="Raylib" /></a>
+<a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" /></a>
+<a href="https://man7.org/linux/man-pages/man7/pthreads.7.html"><img src="https://img.shields.io/badge/POSIX_Threads-444444?style=flat-square" alt="POSIX Threads" /></a>
+
+### 03 · ArchGuard — AI-Powered Pull Request Risk Analyzer
+
+<p align="center">
+  <a href="https://github.com/b25cs1060-cmyk/ArchGuard_Hackathon"><img src="assets/projects/archguard.png" alt="Generated ArchGuard security and risk analysis artwork" width="82%" /></a>
+</p>
+
+An AI-assisted code-safety pipeline that evaluates pull requests for structural and architectural risks, adds historical incident context, and supports risk-aware remediation.
+
+- Static AST analysis to flag structural issues in changed code.
+- Pinecone retrieval over an incident corpus to add operational context and estimate blast radius.
+- LangGraph orchestration with a human-in-the-loop step for business context and risk scoring.
+- GitHub API integration for pull-request analysis and rollback workflows.
+
+<a href="https://github.com/b25cs1060-cmyk/ArchGuard_Hackathon"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="ArchGuard repository" /></a>
+<a href="https://arch-guard-hackathon.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="ArchGuard live demo" /></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
+<a href="https://langchain-ai.github.io/langgraph/"><img src="https://img.shields.io/badge/LangGraph-2D6A4F?style=flat-square" alt="LangGraph" /></a>
+<a href="https://www.pinecone.io/"><img src="https://img.shields.io/badge/Pinecone-008A7A?style=flat-square" alt="Pinecone" /></a>
+<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></a>
+<a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
+
+### 04 · Counsel.AI — Conversational College Guidance
+
+<p align="center">
+  <a href="https://github.com/HerilMistry/Counsel.ai/tree/nightmonk"><img src="assets/projects/counsel-ai.png" alt="Generated Counsel.AI student guidance artwork" width="82%" /></a>
+</p>
+
+An AI-powered conversational guidance platform for personalized, data-grounded college and branch selection.
+
+- Agentic orchestration with LangChain for multi-step guidance conversations.
+- MCP servers to connect course, institution, and alumni information.
+- Pinecone semantic retrieval and RAG for grounding recommendations in relevant data.
+- Adaptive conversation memory, with a Django REST backend and React frontend.
+
+<a href="https://github.com/HerilMistry/Counsel.ai/tree/nightmonk"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Counsel.AI repository" /></a>
+<a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain" /></a>
+<a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-6B4FBB?style=flat-square" alt="Model Context Protocol" /></a>
+<a href="https://www.pinecone.io/"><img src="https://img.shields.io/badge/Pinecone-008A7A?style=flat-square" alt="Pinecone" /></a>
+<a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /></a>
+<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></a>
+
+---
+
+## Beyond the Screen
+
+Outside projects and coursework, I enjoy **table tennis**, travelling, exploring new places, and learning from people with different perspectives.
+
+## Let's Connect
+
+I'm always glad to connect with people who enjoy learning, building, and exchanging ideas.
+
+<p align="center">
+  <a href="https://github.com/UjwalDwivedi"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/ujwal-dwivedi-216ba139a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:ujwaldwivedi172@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://ujwal-portfolio-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-14B8A6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+</p>
+
+<details>
+  <summary><strong>Generated visual concepts used while designing this README</strong></summary>
+  <p>These are illustrative design explorations, not screenshots of live project interfaces. The project cards above use cropped artwork from these concepts, alongside the dedicated A-Mazing illustration.</p>
+  <img src="assets/generated-concepts/readme-concept-1.png" alt="Generated README concept artwork one" width="100%" />
+  <br />
+  <img src="assets/generated-concepts/readme-concept-2.png" alt="Generated README concept artwork two" width="100%" />
+  <br />
+  <img src="assets/generated-concepts/a-mazing-artwork.png" alt="Generated A-Mazing artwork" width="100%" />
+</details>
 
 <div align="center">
-<img src="assets/project-images/inframind.png" width="85%" alt="Inframind project visualization"/>
-</div>
-
-An autonomous Kubernetes incident-response pipeline designed for a live ML inference service.
-
-**What it does:**
-- Detects infrastructure anomalies and investigates potential root causes.
-- Uses parallel Metrics, Logs and Kubernetes observation agents.
-- Implements semantic log retrieval using Qdrant.
-- Builds a typed NetworkX evidence graph connecting infrastructure signals.
-- Introduces adversarial verification to challenge diagnoses before remediation.
-- Supports human-approved rollbacks and automated stabilization.
-
-**Tech Stack:** Python · Kubernetes · LangGraph · Qdrant · Prometheus · Loki · NetworkX · FastAPI
-
----
-
-### 02. A-Mazing
-**Real-Time Maze Generation & Pathfinding Visualizer**
-
-<div align="center">
-<img src="assets/project-images/a-mazing.png" width="85%" alt="A-Mazing pathfinding visualizer"/>
-</div>
-
-An interactive maze-generation and pathfinding visualization application built in C and Raylib.
-
-**What it does:**
-- Generates mazes using Depth-First Search, Binary Tree and Sidewinder algorithms.
-- Visualizes A*, BFS, DFS and Dijkstra's pathfinding algorithms.
-- Implements custom min-heaps, queues and stacks.
-- Uses POSIX threads to separate solver execution from rendering.
-- Provides live speed controls, dynamic cell sizing and benchmarking.
-
-**Tech Stack:** C · Raylib · POSIX Threads · Data Structures · Graph Algorithms · Multithreading
-
----
-
-### 03. ArchGuard
-**AI-Powered Pull Request Risk Analysis & Rollback Engine**
-
-<div align="center">
-<img src="assets/project-images/archguard.png" width="85%" alt="ArchGuard project visualization"/>
-</div>
-
-An intelligent system designed to analyze code changes, identify architectural risks and support safer software deployments.
-
-**What it does:**
-- Performs AST-based static code analysis.
-- Uses Pinecone-powered RAG for contextual analysis.
-- Orchestrates risk analysis through LangGraph.
-- Implements human-in-the-loop approval and blast-radius scoring.
-- Uses GitHub REST APIs and Git-tree operations for replacement-based rollbacks.
-- Provides a React dashboard for monitoring and reviewing risks.
-
-**Tech Stack:** Python · AST · LangGraph · Pinecone · FastAPI · GitHub REST API · React
-
-[Explore Repository](https://github.com/b25cs1060-cmyk/ArchGuard_Hackathon)
-
----
-
-### 04. Counsel.AI
-**Intelligent Multi-Agent Student Advisory Platform**
-
-<div align="center">
-<img src="assets/project-images/counsel-ai.png" width="85%" alt="Counsel AI project visualization"/>
-</div>
-
-A student advisory platform designed around intelligent agents and contextual conversations.
-
-**What it does:**
-- Uses LangChain agents to coordinate advisory workflows.
-- Integrates MCP servers for tool-based interactions.
-- Uses Pinecone for semantic information retrieval.
-- Implements adaptive conversational memory.
-- Provides a Django REST backend and React frontend.
-
-**Tech Stack:** Python · LangChain · MCP · Pinecone · Django REST Framework · React
-
-[Explore Repository](https://github.com/HerilMistry/Counsel.ai/tree/nightmonk)
-
----
-
-## Technical Interests & Toolkit
-
-| Category | Technologies |
-|---|---|
-| Languages | Python, C, C++, JavaScript |
-| AI / ML | PyTorch, Scikit-learn, Deep Learning |
-| Agentic AI | LangChain, LangGraph, MCP |
-| Data & Retrieval | Pinecone, Qdrant, Vector Search |
-| Backend | FastAPI, Django, REST APIs |
-| Infrastructure | Docker, Kubernetes, Prometheus |
-| Systems | Data Structures, Algorithms, Multithreading |
-| Development | Git, Linux, Raylib |
-
----
-
-## Beyond Technology
-
-Outside building projects, I enjoy:
-
-- Playing table tennis.
-- Exploring new places.
-- Participating in technical events and collaborative projects.
-- Learning about engineering problems across different disciplines.
-
----
-
-## Currently Exploring
-
-- Multi-agent AI architectures.
-- LLM applications and retrieval systems.
-- Machine learning and deep learning.
-- Software architecture and systems engineering.
-- Computational approaches to biological problems.
-
----
-
-<div align="center">
-
-## Let's build something useful.
-
-Always interested in interesting ideas, collaborations and opportunities to learn.
-
-[![Portfolio](https://img.shields.io/badge/Explore%20My%20Portfolio-0B1724?style=for-the-badge&logo=vercel&logoColor=28C6B8)](https://ujwal-portfolio-alpha.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UjwalDwivedi)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1724&height=75&section=footer&text=BUILT%20WITH%20CURIOSITY.&fontSize=17&fontColor=28C6B8"/>
-
+  <sub>Curiosity into working systems. · Built with consistency and a willingness to learn.</sub>
 </div>
