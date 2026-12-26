@@ -72,7 +72,7 @@ I enjoy exploring how technology can turn complex ideas into useful systems. My 
 ### 01 · InfraMind — Autonomous Incident Response & Remediation
 
 <p align="center">
-  <a href="https://github.com/devlup-labs/InfraMind"><img src="assets/projects/inframind.png" alt="Generated InfraMind architecture artwork" width="82%" /></a>
+  <a href="https://github.com/devlup-labs/InfraMind"><img src="assets/projects/infra.png" alt="Generated InfraMind architecture artwork" width="82%" /></a>
 </p>
 
 An AI-driven, self-healing Kubernetes observability pipeline for a live ML inference workload. It monitors system signals, investigates anomalies, reasons over operational evidence, and coordinates guarded remediation with a human-readable incident report.
@@ -111,7 +111,7 @@ A real-time maze generation and pathfinding visualizer built in C with Raylib. I
 ### 03 · ArchGuard — AI-Powered Pull Request Risk Analyzer
 
 <p align="center">
-  <a href="https://github.com/b25cs1060-cmyk/ArchGuard_Hackathon"><img src="assets/projects/archguard.png" alt="Generated ArchGuard security and risk analysis artwork" width="82%" /></a>
+  <a href="https://github.com/b25cs1060-cmyk/ArchGuard_Hackathon"><img src="assets/projects/archguard-logo.webp" alt="Generated ArchGuard security and risk analysis artwork" width="82%" /></a>
 </p>
 
 An AI-assisted code-safety pipeline that evaluates pull requests for structural and architectural risks, adds historical incident context, and supports risk-aware remediation.
