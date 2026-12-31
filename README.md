@@ -149,6 +149,27 @@ An AI-powered conversational guidance platform for personalized, data-grounded c
 <a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /></a>
 <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></a>
 
+### 05 · CropWater — Crop, Stress & Irrigation Intelligence from Space
+
+<p align="center">
+  <a href="https://github.com/UjwalDwivedi/cropwater"><img src="assets/projects/cropwater-logo.png" alt="CropWater project logo" width="82%" /></a>
+</p>
+
+An end-to-end geospatial ML and full-stack analytics platform that maps crops across northern and eastern India from Sentinel-1 radar and Sentinel-2 optical time series, tracks field-level growth stages, estimates 8-day water demand with an FAO-56 water balance, and serves results through a read-only FastAPI backend and React map app.
+
+- Built a 6,044-field × 25-window × 17-channel satellite and weather cube (AgriFieldNet, Sentinel-1/2, CHIRPS, ERA5-Land) using Google Earth Engine with frozen 10 km spatial block splits (SHA-256 verified) and one-time scored test sets.
+- Trained a 3-network ensemble (TempCNN, modality-dropout TempCNN, optical/radar fusion) alongside XGBoost, Random Forest, and masked LSTM baselines—losing only ~0.06 macro-F1 under radar-only fallback vs. 0.34 without modality dropout.
+- Derived FAO-56 growth calendars from per-field NDVI curves (cross-checked against Sentinel-1 VH radar timing) and simulated 8-day root-zone depletion and irrigation advisories (cross-checked against ERA5 soil moisture and MODIS ET).
+- Shipped a Dockerized read-only FastAPI service and React + TanStack Start map explorer that surfaces uncertainty transparently (<0.7 confidence flags, calibration error, and unvalidated indices), backed by 88 passing Python tests.
+
+<a href="https://github.com/UjwalDwivedi/cropwater"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="CropWater repository" /></a>
+<a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /></a>
+<a href="https://earthengine.google.com/"><img src="https://img.shields.io/badge/Earth_Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white" alt="Google Earth Engine" /></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
+<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></a>
+<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></a>
+<a href="https://xgboost.readthedocs.io/"><img src="https://img.shields.io/badge/XGBoost-189AB4?style=flat-square" alt="XGBoost" /></a>
+
 ---
 
 ## Beyond the Screen
@@ -165,4 +186,4 @@ I'm always glad to connect with people who enjoy learning, building, and exchang
   <a href="mailto:ujwaldwivedi172@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://ujwal-portfolio-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-14B8A6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
-
+```[cite: 3, 8]
